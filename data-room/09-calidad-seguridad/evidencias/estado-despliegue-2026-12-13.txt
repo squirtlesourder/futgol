@@ -1,0 +1,7 @@
+﻿ESTADO DEL DESPLIEGUE - 2026-12-13
+
+== GET /api/health ==
+{"success":true,"data":{"status":"ok","version":"2.0.0","environment":"production","database":"up"}}
+
+== GET /api/public/stats ==
+{"success":true,"data":{"players":36,"matches":16,"goals":32,"clans":4,"tournaments":2}}

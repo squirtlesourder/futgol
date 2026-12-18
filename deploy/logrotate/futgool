@@ -1,0 +1,15 @@
+# =====================================================================
+# Futgool - rotación de logs de la API
+# Instalar en: /etc/logrotate.d/futgool
+# copytruncate porque uvicorn mantiene el descriptor abierto (append:).
+# =====================================================================
+/var/log/futgool/*.log {
+    daily
+    rotate 14
+    compress
+    delaycompress
+    missingok
+    notifempty
+    copytruncate
+    su futgool futgool
+}

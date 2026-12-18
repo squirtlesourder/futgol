@@ -1,0 +1,41 @@
+# =====================================================================
+# Futgool API - unit de systemd para Amazon EC2 (Ubuntu)
+# Instalar en: /etc/systemd/system/futgool-api.service
+# =====================================================================
+[Unit]
+Description=Futgool Player App API (FastAPI + Amazon RDS)
+Documentation=https://github.com/chiekuro/futgool-player-app
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=futgool
+Group=futgool
+WorkingDirectory=/opt/futgool/backend-py
+EnvironmentFile=/etc/futgool/futgool.env
+Environment=PYTHONDONTWRITEBYTECODE=1
+# 127.0.0.1: solo nginx expone la API a Internet.
+# Ajusta --workers según el tamaño de la instancia (2 x vCPU + 1 es una guía).
+ExecStart=/opt/futgool/venv/bin/uvicorn app.main:app \
+    --host 127.0.0.1 \
+    --port 8000 \
+    --workers 2 \
+    --proxy-headers \
+    --forwarded-allow-ips=127.0.0.1
+Restart=always
+RestartSec=3
+TimeoutStopSec=20
+
+# Endurecimiento básico
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=full
+ProtectHome=true
+ReadWritePaths=/var/log/futgool
+
+StandardOutput=append:/var/log/futgool/api.log
+StandardError=append:/var/log/futgool/api.error.log
+
+[Install]
+WantedBy=multi-user.target

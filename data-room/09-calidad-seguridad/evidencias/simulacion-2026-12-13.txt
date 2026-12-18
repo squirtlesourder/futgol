@@ -1,0 +1,29 @@
+﻿SIMULACIONES DE SEGURIDAD - Futgool - 2026-12-13
+Entorno autorizado: http://13.59.94.133/api (despliegue propio)
+
+== 1. Acceso a /admin/users sin token ==
+{"success":false,"error":{"code":"AUTH_REQUIRED","message":"Debes iniciar sesi├│n para realizar esta acci├│n."}}
+HTTP 401
+
+== 2. Login valido como jugador ==
+HTTP 200; token JWT recibido para rol player
+
+== 3. Jugador autenticado intenta /admin/users (escalamiento) ==
+{"success":false,"error":{"code":"FORBIDDEN","message":"No tienes permisos para realizar esta acci├│n."}}
+HTTP 403
+
+== 4. Token JWT manipulado en /auth/me ==
+{"success":false,"error":{"code":"TOKEN_INVALID","message":"El token de sesi├│n no es v├ílido."}}
+HTTP 401
+
+== 5. Intento de inyeccion SQL en login ==
+{"success":false,"error":{"code":"VALIDATION_ERROR","message":"Revisa los campos marcados.","fields":{"email":"Ingresa un correo v├ílido."}}}
+HTTP 422
+
+== 6. Credenciales invalidas (cuenta inexistente, sin bloquear cuentas demo) ==
+{"success":false,"error":{"code":"INVALID_CREDENTIALS","message":"Correo o contrase├▒a incorrectos."}}
+HTTP 401
+
+== 7. Endpoint inexistente ==
+{"detail":"Not Found"}
+HTTP 404

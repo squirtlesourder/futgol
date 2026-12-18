@@ -1,0 +1,9 @@
+/* Punto de entrada de estilos. El orden importa: base → componentes → layout → páginas → responsive. */
+@import './styles/base.css';
+@import './styles/components.css';
+@import './styles/layout.css';
+@import './styles/pages-core.css';
+@import './styles/pages-extra.css';
+@import './styles/responsive.css';
+@import './styles/features.css';
+@import './styles/readability.css';

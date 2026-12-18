@@ -1,0 +1,151 @@
+/* ==========================================================================
+   Futgool · CHIEKURO — capa de legibilidad
+   Se carga al final para elevar los tamaños mínimos sin tocar cada página.
+   Todos los valores salen de la escala definida en base.css.
+   ========================================================================== */
+
+/* Texto auxiliar muy pequeño: mínimo 12 px. */
+.quick-action__copy small,
+.result-row__date small,
+.result-row__teams small,
+.pending-list small,
+.clan-mini__copy small,
+.tournament-mini-list small,
+.recommend-card__top,
+.match-card__date,
+.match-card__capacity-meta,
+.match-card__organizer,
+.scoreboard__team small,
+.scoreboard__vs small,
+.participant__position,
+.timeline__meta,
+.team-card__head small,
+.team-card__member-rating,
+.balance-team__average,
+.balance__actions small,
+.fixture-round__head small,
+.fixture__score span,
+.bracket__round-title span,
+.qr-token__copy code,
+.rating-player__head small,
+.rating-player__actions,
+.player-card__identity > span,
+.compare-hero__player small,
+.compare-hero__scoreline span,
+.role-banner__copy small,
+.event-queue__copy small,
+.feed-list li small,
+.tabs__count,
+.assistant__note {
+  font-size: var(--fs-2xs);
+  line-height: var(--lh-tight);
+}
+
+/* Texto secundario: mínimo 12.5 px. */
+.dashboard__profile-head small,
+.dashboard__profile-rating,
+.result-row__date strong,
+.result-row__teams strong,
+.pending-list strong,
+.recommend-card p,
+.recommend-card__cta,
+.match-card__meta,
+.filters__summary,
+.fact-list li,
+.timeline__title span,
+.timeline__note,
+.balance-team li,
+.balance__explanation,
+.balance-note__head,
+.balance-note p,
+.fixture-round__head span,
+.fixture__side strong,
+.bracket__team,
+.qr-token__copy p,
+.qr-history li,
+.rating-panel__average small,
+.comment-list__head strong,
+.comment-list p,
+.history-row,
+.history-row__date strong,
+.review__head,
+.review p,
+.top-ratings > div,
+.top-ratings li,
+.compare-hero__summary,
+.profile-hero__identity p,
+.profile-hero__bio,
+.profile-side-cta p,
+.role-banner__copy strong,
+.feed-list li strong,
+.role-split__head,
+.dashboard-empty p,
+.stat-tile__label,
+.stat-tile__hint,
+.progress__meta,
+.tabs__tab,
+.badge,
+.alert__copy strong {
+  font-size: var(--fs-xs);
+}
+
+/* Cuerpo de componentes: mínimo 13.5 px. */
+.data-table,
+.participant__main strong,
+.participant__name,
+.timeline__title,
+.team-card__head strong,
+.team-card__member-name a,
+.clan-mini__copy strong,
+.tournament-mini-list strong,
+.quick-action__copy strong,
+.balance-team__head strong,
+.rating-panel__form h4,
+.rating-panel__comments h4,
+.rating-player__head strong,
+.comment-list li,
+.player-card__rating,
+.player-picker__head strong,
+.history-row__main strong,
+.history-row__score,
+.stat-compare__value,
+.event-queue__copy strong,
+.modal__header p,
+.json-details,
+.toast__message,
+.section-header p,
+.page-header p,
+.empty-state p,
+.error-state p,
+.loading-state {
+  font-size: var(--fs-sm);
+  line-height: 1.5;
+}
+
+/* Controles y etiquetas. */
+.btn--md { font-size: var(--fs-md); }
+.btn--sm { font-size: var(--fs-xs); }
+.btn--xs { font-size: var(--fs-2xs); }
+.eyebrow { font-size: var(--fs-2xs); letter-spacing: 0.13em; }
+.data-table th { font-size: var(--fs-2xs); letter-spacing: 0.07em; }
+.data-table td { line-height: 1.5; }
+.select--inline { font-size: var(--fs-xs); }
+.field__label { font-size: var(--fs-xs); }
+.checkbox { font-size: var(--fs-sm); }
+.checkbox__desc { font-size: var(--fs-2xs); }
+
+/* Encabezados con más aire para lectura en pantallas grandes. */
+.section-header h2 { font-size: 20px; }
+.section-header p { max-width: 720px; }
+.page-header p { max-width: 720px; line-height: 1.6; }
+
+/* Enlaces y datos clave. */
+.fact-list li { padding: 10px 0; }
+.fact-list dt { color: var(--muted); }
+.fact-list dd { font-weight: 700; text-align: right; }
+
+/* El panel del asistente hereda la escala y evita texto diminuto. */
+.assistant-msg__bubble,
+.assistant__input,
+.assistant-result__copy strong { font-size: var(--fs-sm); }
+.assistant-result__copy small { font-size: var(--fs-2xs); }

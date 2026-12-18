@@ -1,0 +1,47 @@
+﻿CABECERAS HTTP - http://13.59.94.133 - 2026-12-13
+
+== GET / (HEAD) ==
+HTTP/1.1 200 OK
+Server: nginx
+Date: Sun, 13 Dec 2026 20:00:03 GMT
+Content-Type: text/html
+Content-Length: 643
+Last-Modified: Wed, 02 Dec 2026 17:50:16 GMT
+Connection: keep-alive
+ETag: "6b105a58-283"
+X-Content-Type-Options: nosniff
+X-Frame-Options: DENY
+Referrer-Policy: strict-origin-when-cross-origin
+Permissions-Policy: camera=(self), geolocation=(), microphone=()
+Content-Security-Policy: default-src 'self'; base-uri 'self'; object-src 'none'; frame-ancestors 'none'; form-action 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; connect-src 'self'; worker-src 'self' blob:; manifest-src 'self'
+Accept-Ranges: bytes
+
+
+== GET /assets/no-existe.js ==
+HTTP/1.1 404 Not Found
+Server: nginx
+Date: Sun, 13 Dec 2026 20:00:04 GMT
+Content-Type: text/html
+Content-Length: 146
+Connection: keep-alive
+X-Content-Type-Options: nosniff
+X-Frame-Options: DENY
+Referrer-Policy: strict-origin-when-cross-origin
+Permissions-Policy: camera=(self), geolocation=(), microphone=()
+Content-Security-Policy: default-src 'self'; base-uri 'self'; object-src 'none'; frame-ancestors 'none'; form-action 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; connect-src 'self'; worker-src 'self' blob:; manifest-src 'self'
+
+
+== GET /api/no-existe ==
+HTTP/1.1 404 Not Found
+Server: nginx
+Date: Sun, 13 Dec 2026 20:00:04 GMT
+Content-Type: application/json
+Content-Length: 22
+Connection: keep-alive
+vary: Origin
+X-Content-Type-Options: nosniff
+X-Frame-Options: DENY
+Referrer-Policy: strict-origin-when-cross-origin
+Permissions-Policy: camera=(self), geolocation=(), microphone=()
+Content-Security-Policy: default-src 'self'; base-uri 'self'; object-src 'none'; frame-ancestors 'none'; form-action 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; connect-src 'self'; worker-src 'self' blob:; manifest-src 'self'
+

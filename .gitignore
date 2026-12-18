@@ -1,0 +1,51 @@
+# Dependencias, builds y caches
+node_modules/
+dist/
+build/
+coverage/
+htmlcov/
+.vite/
+.parcel-cache/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Entorno local y secretos
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+deploy/systemd/futgool.env
+backend/config/config.php
+
+# Logs
+*.log
+logs/
+
+# Evidencia de pruebas y videos (pesados / personales)
+tests/selenium/artifacts/
+artifacts/
+*.mp4
+*.webm
+*.mov
+*.mkv
+*.avi
+
+# Sistema y editores
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
+*.swp
+*~

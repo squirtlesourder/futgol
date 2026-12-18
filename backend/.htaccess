@@ -1,0 +1,2 @@
+# Capa de defensa si Apache apunta por error a la raíz del backend.
+Require all denied

@@ -1,0 +1,12 @@
+Options -Indexes
+RewriteEngine On
+
+# API REST: todas las solicitudes se resuelven en index.php
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^ index.php [QSA,L]
+
+# No permitir listar ni descargar archivos internos
+<FilesMatch "\.(sql|log|ini|env)$">
+  Require all denied
+</FilesMatch>

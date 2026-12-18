@@ -1,0 +1,21 @@
+# =====================================================================
+# Futgool - limpieza diaria de tablas operativas
+# Instalar en: /etc/systemd/system/futgool-cleanup.service
+# =====================================================================
+[Unit]
+Description=Futgool - limpieza de registros antiguos
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+User=futgool
+Group=futgool
+WorkingDirectory=/opt/futgool/backend-py
+EnvironmentFile=/etc/futgool/futgool.env
+Environment=PYTHONDONTWRITEBYTECODE=1
+ExecStart=/opt/futgool/venv/bin/python -m app.cleanup
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=full
+ProtectHome=true
